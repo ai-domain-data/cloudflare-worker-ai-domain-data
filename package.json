@@ -1,0 +1,27 @@
+{
+  "name": "@ai-domain-data/cloudflare-worker",
+  "version": "0.1.1",
+  "description": "Cloudflare Worker for serving AI Domain Data Standard domain-profile.json",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "ai-domain-data",
+    "cloudflare",
+    "worker",
+    "domain-profile",
+    "well-known"
+  ],
+  "author": "AI Domain Data Standard",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241106.0",
+    "typescript": "^5.3.3",
+    "wrangler": "^3.78.0"
+  }
+}
+

@@ -1,0 +1,26 @@
+name = "ai-domain-data-worker"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# Environment variables (set these in Cloudflare dashboard or via wrangler)
+# Uncomment and customize these values for your site:
+[vars]
+AIDD_SPEC = "https://ai-domain-data.org/spec/v0.1"
+AIDD_NAME = "Example Site"
+AIDD_DESCRIPTION = "A description of your site or organization"
+AIDD_WEBSITE = "https://example.com"
+AIDD_CONTACT = "contact@example.com"
+# AIDD_LOGO = "https://example.com/logo.png"  # Optional
+# AIDD_ENTITY_TYPE = "Organization"  # Optional
+# AIDD_JSONLD = '{"@context":"https://schema.org","@type":"Organization"}'  # Optional
+
+# Optional: Uncomment to use KV for storage
+# [[kv_namespaces]]
+# binding = "AIDD"
+# id = "your-kv-namespace-id"
+
+# Routes configuration
+# For production, set up a route in Cloudflare dashboard:
+# Route: example.com/.well-known/domain-profile.json
+# Or use a custom domain with Workers Routes
+
