@@ -167,15 +167,7 @@ The worker sets `Cache-Control: public, max-age=300` (5 minutes) to balance fres
 2. Add a custom domain in Workers & Pages
 3. The worker will automatically handle `/.well-known/domain-profile.json`
 
-### Option 3: Subdomain
-
-Deploy to a subdomain like `aidd.example.com` and set up DNS:
-
-```
-aidd.example.com CNAME example.com
-```
-
-Then access at `https://aidd.example.com/.well-known/domain-profile.json`
+**Important:** The AI Domain Data Standard requires the profile to be served at the main domain's `/.well-known/domain-profile.json` path. Tools and resolvers will check the main domain, not subdomains. Ensure your route configuration points to your main domain.
 
 ## Testing
 
